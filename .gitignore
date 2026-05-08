@@ -1,0 +1,93 @@
+# =========================
+# Unity generated folders
+# =========================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Unity cache / local generated data
+UserSettings/
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity crash / profiler
+sysinfo.txt
+*.stackdump
+
+# =========================
+# OS generated files
+# =========================
+
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Rider / JetBrains
+# =========================
+
+.idea/
+*.sln.iml
+
+# =========================
+# Visual Studio
+# =========================
+
+.vs/
+*.csproj
+*.sln
+*.user
+*.userosscache
+*.suo
+*.sdf
+*.opensdf
+
+# =========================
+# Builds
+# =========================
+
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+
+# =========================
+# Do NOT ignore baked lighting assets
+# =========================
+# Keep these tracked if they are inside Assets/
+# Examples:
+# Assets/**/LightingData.asset
+# Assets/**/Lightmap-*.exr
+# Assets/**/ReflectionProbe*.exr
+#
+# Important:
+# Do not add rules like:
+# *.exr
+# *.asset
+# because baked lighting and Unity assets may be excluded.
