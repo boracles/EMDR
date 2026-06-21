@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: e9b0b2026f61aa64faddf0c98e0c3761
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - blsBall: {instanceID: 0}
+  - pauseSprite: {instanceID: 0}
+  - resumeSprite: {instanceID: 0}
+  - btnImage: {instanceID: 0}
+  - skyboxActive: {instanceID: 0}
+  - skyboxPaused: {instanceID: 0}
+  - hudImage: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
